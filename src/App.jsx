@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 function App() {
-  const [Color, setColor] = useState("Grey")
+  const [Color, setColor] = useState("#EBE2E2")
 
   return (
     <div className='w-full h-screen duration-200'
